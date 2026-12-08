@@ -21,3 +21,4 @@ records the short form next to the code. Add an entry whenever a real choice is 
 | D13 | CI/CD | Lint, strict types, tests on every PR; image to GHCR after main is green | Slower merges; main is always deployable |
 | D14 | Code review | In-repo reviewer agent, run locally and on every PR | API cost per PR; consistent, teaching-focused reviews |
 | D15 | Commits | Small, single-purpose, conventional prefixes | More commits; history reads as a design log |
+| D16 | BM25 IDF | Lucene form ln(1 + (N - df + 0.5)/(df + 0.5)) | Slightly different from textbook BM25; never negative, so common terms can't subtract score |
