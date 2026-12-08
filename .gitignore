@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Large local artifacts: never commit crawls, indexes, model weights
+data/
+indexes/
+models/
+runs/
+*.bin
+*.pt
+*.safetensors
